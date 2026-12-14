@@ -11,9 +11,8 @@ I'm a research and programme support professional with a background in Economics
 -  MA Gender Studies – University College Dublin.
 -  BA Economics and Sociology – Kisii University.
 - Currently pursuing a Diploma in Data Analytics at Dorset College.
-- 
-- Interested in data analysis, research, business intelligence and social impact analytics.
-- Continuously developing my technical skills through practical projects.
+
+Interested in data analysis, research, business intelligence and social impact analytics.Continuously developing my technical skills through practical projects.
 
 **Technical Skills**
 

@@ -1,73 +1,47 @@
-<div align="center">
-  <img height="150" src="https://camo.githubusercontent.com/62da68eb62b1e5f175f7d1f0191dd89a653d7908feb22d37d4a0ab07365d6791/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4d3967624264396e6244724f5475314d71782f67697068792e676966"  />
-</div>
+**Hi, I'm Sharon Chiru Shume!**
 
-###
+Social Impact|Research & Data Analytics Professional | Python | SQL | Power BI
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-</div>
+Welcome to my GitHub profile!
 
-###
+I'm a research and programme support professional with an academic background in Economics and Sociology and Gender Studies, currently developing my expertise in Data Analytics.
 
-<h1 align="center">hey there 👋</h1>
+I'm passionate about transforming raw data into meaningful insights that support evidence-based decision-making.
 
-###
+**About Me**
 
-<h3 align="left">👩‍💻  About Me</h3>
+- 🎓 MA Gender Studies – University College Dublin.
+- 🎓 BA Economics and Sociology – Kisii University.
+- Currently pursuing a Diploma in Data Analytics at Dorset College.
+- Interested in data analysis, research, business intelligence and social impact analytics.
+- Continuously developing my technical skills through practical projects.
 
-###
+**Technical Skills**
 
-<p align="left">I'm  Sharon Chiru from Nairobi Kenya.<br> 📚 I'm currently building my coding journey by learning something new everyday.</p>
+- Programming & Analysis: Python, Pandas
+- Databases: SQL, MySQL
+- Data Visualisation: Microsoft Power BI
+- Data Analysis Tools:Microsoft Excel
+- Development Environment:Jupyter Notebook
 
-###
+ **Featured Projects**
 
-<h3 align="left">🛠 Language and tools</h3>
+1. Brightcart Sales Analysis
+- Data cleaning and manipulation using Python and Pandas.
+- Exploratory data analysis.
+- Sales performance and product category analysis.
+- Business insights and recommendations.
+More projects coming soon!
 
-###
+**Areas of Interest**
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-plain-wordmark.svg" height="40" alt="ruby logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain-wordmark.svg" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/circleci/circleci-plain.svg" height="40" alt="circleci logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-</div>
+- Business Intelligence
+- Data Analytics
+- Social Impact Analytics
+- Research and Evidence-Based Decision-Making
+- Gender and Social Inclusion
 
-###
+**Let's Connect**
 
-<h3 align="left">🔥   My Stats :</h3>
+I'm always interested in learning, collaborating and connecting with people working in data analytics and research.
 
-###
-
-<div align="center">
-  <img height="200" src="https://i.imgflip.com/65efzo.gif"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-read-medium-git-main.pahlevikun.vercel.app/latest?limit=4" alt="Layout with last medium posts"  />
-</div>
-
-###

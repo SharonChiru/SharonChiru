@@ -1,18 +1,17 @@
 **Hi, I'm Sharon Chiru Shume!**
 
-Social Impact|Research & Data Analytics Professional | Python | SQL | Power BI
+**Social Impact|Research & Data Analytics Professional | Python | SQL | Power BI**
 
 Welcome to my GitHub profile!
 
-I'm a research and programme support professional with an academic background in Economics and Sociology and Gender Studies, currently developing my expertise in Data Analytics.
-
-I'm passionate about transforming raw data into meaningful insights that support evidence-based decision-making.
+I'm a research and programme support professional with a background in Economics, Sociology and Gender Studies. I'm currently expanding my expertise in Data Analytics, combining research experience with technical skills to transform data into meaningful insights
 
 **About Me**
 
-- 🎓 MA Gender Studies – University College Dublin.
-- 🎓 BA Economics and Sociology – Kisii University.
+-  MA Gender Studies – University College Dublin.
+-  BA Economics and Sociology – Kisii University.
 - Currently pursuing a Diploma in Data Analytics at Dorset College.
+- 
 - Interested in data analysis, research, business intelligence and social impact analytics.
 - Continuously developing my technical skills through practical projects.
 
